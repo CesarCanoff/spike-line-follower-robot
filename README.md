@@ -18,14 +18,14 @@ The robot follows a black line using two color sensors and four motors, and reac
 
 ## Files
 
-- `Projeto_1.lms` — original block-based project (LEGO SPIKE app)
-- `Projeto_1.py` — Python version (SPIKE App 3)
+- `line-follower-robot.lms` — original block-based project (LEGO SPIKE app)
+- `line-follower-robot.py` — Python version (SPIKE App 3)
 
 ## Usage
 
 1. Open the LEGO SPIKE app (version 3).
-2. For the block version, open `Projeto_1.lms`.
-3. For the Python version, create a Python project, paste the contents of `Projeto_1.py` and upload it to the hub.
+2. For the block version, open `line-follower-robot.lms`.
+3. For the Python version, create a Python project, paste the contents of `line-follower-robot.py` and upload it to the hub.
 
 ## Tuning
 
@@ -35,8 +35,7 @@ The robot follows a black line using two color sensors and four motors, and reac
 
 ## Credits
 
-Developed by **[your name / team]** — **[school name]**, **[city]**.
-Robotics training — **[year]**.
+Developed by **Team DK (Drift King)** — **Robótica Navieducation**, Naviraí, MS, Brazil (2026).
 
 ## License
 
